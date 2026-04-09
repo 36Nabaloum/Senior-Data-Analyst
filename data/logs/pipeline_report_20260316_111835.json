@@ -1,0 +1,56 @@
+{
+  "pipeline_run": {
+    "run_id": "20260316_111835",
+    "timestamp": "2026-03-16T11:18:35.970028",
+    "status": "SUCCESS",
+    "version": "2.0"
+  },
+  "datasets": {
+    "nutrition": {
+      "rows": 500,
+      "columns": 24,
+      "nulls": 6,
+      "memory_kb": 449.0
+    },
+    "budget": {
+      "rows": 120,
+      "columns": 20,
+      "nulls": 0,
+      "memory_kb": 70.6
+    },
+    "beneficiaries": {
+      "rows": 253,
+      "columns": 20,
+      "nulls": 20,
+      "memory_kb": 223.9
+    }
+  },
+  "kpis": {
+    "nutrition": {
+      "total_screened": 500,
+      "sam_count": 242,
+      "mam_count": 76,
+      "normal_count": 182,
+      "sam_rate_pct": 48.4,
+      "oedema_count": 130,
+      "referred_count": 124,
+      "avg_muac_cm": 12.5
+    },
+    "budget": {
+      "total_projects": 120,
+      "total_budget_usd": 30662686.43,
+      "total_spent_usd": 18480629.54,
+      "avg_utilisation_pct": 60.4,
+      "overbudget_projects": 9,
+      "active_projects": 45
+    },
+    "beneficiaries": {
+      "total_registered": 253,
+      "pct_female": 67.2,
+      "pct_children": 53.4,
+      "pct_idp": 24.5,
+      "countries": 4,
+      "programs": 4
+    }
+  }
+}

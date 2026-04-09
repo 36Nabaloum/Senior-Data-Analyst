@@ -1,0 +1,51 @@
+_id,meta/instanceID,country,region,organization,child_name,gender,date_of_birth,screening_date,muac_cm,weight_kg,height_cm,nutrition_status,oedema,referred,_submitted_by,_submission_time
+KBC-00001,uuid:8fbEa9d4D88f3eC7,Mali,Gao,IRC,Child_0001,female,2018-10-19,2024-11-02,13.2,10.2,80.7,Normal,no,no,enumerator1,2024-11-02T00:00:00Z
+KBC-00002,uuid:baDdF74E3BdFEe00,Mali,Tombouctou,UNICEF,Child_0002,female,2019-11-17,2024-08-05,11.0,10.66,123.4,SAM,no,no,enumerator3,2024-08-05T00:00:00Z
+KBC-00003,uuid:B1458A7fE2DdAd82,Burkina Faso,Nord,ACF,Child_0003,female,2018-03-08,2024-11-12,14.3,8.58,70.1,Normal,no,no,enumerator2,2024-11-12T00:00:00Z
+KBC-00004,uuid:C2C416c148C8982D,Burkina Faso,Nord,MSF,Child_0004,female,2016-10-10,2024-06-12,12.3,9.08,53.4,MAM,yes,no,enumerator2,2024-06-12T00:00:00Z
+KBC-00005,uuid:Be56A19F5bDDBbE5,Niger,Diffa,MSF,Child_0005,female,2016-04-03,2025-01-03,11.0,13.23,78.1,SAM,no,no,enumerator2,2025-01-03T00:00:00Z
+KBC-00006,uuid:98D7efF4e3eeAD5C,Niger,Maradi,MSF,Child_0006,female,2016-07-13,2025-03-17,11.1,12.19,78.2,SAM,no,yes,enumerator3,2025-03-17T00:00:00Z
+KBC-00007,uuid:B94AAabddAA4026c,Niger,Diffa,IRC,Child_0007,female,2019-11-30,2024-09-24,11.4,11.97,79.9,SAM,no,no,enumerator3,2024-09-24T00:00:00Z
+KBC-00008,uuid:FB83a229Cf9E356c,Niger,Maradi,UNICEF,Child_0008,male,2016-08-15,2024-10-21,11.3,7.32,104.2,SAM,yes,no,enumerator3,2024-10-21T00:00:00Z
+KBC-00009,uuid:1e0e60752E81bc6C,Burkina Faso,Sahel,IRC,Child_0009,female,2016-12-09,2024-05-02,14.9,8.45,100.1,Normal,no,no,enumerator1,2024-05-02T00:00:00Z
+KBC-00010,uuid:EB37FbA223b0b87B,Mali,Mopti,ACF,Child_0010,male,2018-05-23,2024-05-21,14.9,7.97,75.2,Normal,no,yes,enumerator2,2024-05-21T00:00:00Z
+KBC-00011,uuid:A08f2B59BD1BDCB8,Niger,Zinder,MSF,Child_0011,male,2018-11-12,2024-06-06,12.9,9.6,40.9,Normal,yes,yes,enumerator2,2024-06-06T00:00:00Z
+KBC-00012,uuid:2917d677C0Bdcf0C,Burkina Faso,Nord,MSF,Child_0012,female,2019-11-09,2024-05-26,12.6,9.27,68.3,Normal,yes,no,enumerator1,2024-05-26T00:00:00Z
+KBC-00013,uuid:0EC2Ed1D4A3E08F9,Niger,Zinder,ACF,Child_0013,male,2019-08-13,2024-04-18,12.6,10.44,83.7,Normal,no,no,enumerator1,2024-04-18T00:00:00Z
+KBC-00014,uuid:c4C94B2A5C5eebDb,Mali,Tombouctou,ACF,Child_0014,male,2019-05-30,2024-07-08,11.8,6.68,79.9,MAM,no,no,enumerator2,2024-07-08T00:00:00Z
+KBC-00015,uuid:B0014165E5c6f273,Niger,Maradi,MSF,Child_0015,female,2019-07-07,2024-05-03,12.5,12.77,75.1,Normal,no,no,enumerator1,2024-05-03T00:00:00Z
+KBC-00016,uuid:8768bB034dA1029f,Burkina Faso,Est,MSF,Child_0016,female,2018-08-15,2024-03-13,13.6,4.81,62.1,Normal,yes,no,enumerator3,2024-03-13T00:00:00Z
+KBC-00017,uuid:05d56d4ebd5B20aE,Niger,Zinder,UNICEF,Child_0017,female,2018-02-01,2024-12-30,11.9,9.53,74.6,MAM,no,no,enumerator3,2024-12-30T00:00:00Z
+KBC-00018,uuid:d6A7df11299ec027,Niger,Maradi,ACF,Child_0018,male,2019-04-30,2024-05-26,12.4,7.13,86.1,MAM,no,no,enumerator2,2024-05-26T00:00:00Z
+KBC-00019,uuid:CA825b5F362AC58D,Burkina Faso,Nord,UNICEF,Child_0019,male,2015-04-30,2025-01-31,9.9,0.18,78.1,SAM,no,no,enumerator2,2025-01-31T00:00:00Z
+KBC-00020,uuid:72bdd1cBc7B8B01a,Niger,Zinder,IRC,Child_0020,male,2016-05-12,2024-04-04,11.6,7.13,82.1,MAM,no,yes,enumerator1,2024-04-04T00:00:00Z
+KBC-00021,uuid:e120C670e5b7707E,Mali,Mopti,ACF,Child_0021,male,2019-04-12,2024-03-16,12.1,4.6,88.9,MAM,yes,no,enumerator1,2024-03-16T00:00:00Z
+KBC-00022,uuid:b0d721bFcC37Fff6,Niger,Zinder,MSF,Child_0022,female,2016-10-17,2024-03-31,14.8,7.85,51.3,Normal,no,no,enumerator1,2024-03-31T00:00:00Z
+KBC-00023,uuid:C824B25208dddFF6,Burkina Faso,Sahel,ACF,Child_0023,male,2017-04-04,2024-07-19,10.2,9.86,65.4,SAM,no,no,enumerator3,2024-07-19T00:00:00Z
+KBC-00024,uuid:9c598C7D5ea6BF2B,Niger,Diffa,IRC,Child_0024,female,2016-11-05,2024-09-17,14.3,7.15,78.2,Normal,no,no,enumerator3,2024-09-17T00:00:00Z
+KBC-00025,uuid:eAaf404F9DFEc6dA,Niger,Diffa,IRC,Child_0025,female,2019-07-23,2024-01-08,14.0,4.96,95.0,Normal,no,yes,enumerator3,2024-01-08T00:00:00Z
+KBC-00026,uuid:2cf3EBc8CeF5ba1f,Burkina Faso,Centre,MSF,Child_0026,female,2015-03-01,2024-07-09,11.6,11.22,73.3,MAM,yes,yes,enumerator3,2024-07-09T00:00:00Z
+KBC-00027,uuid:0b4588D833a6CdA3,Burkina Faso,Sahel,ACF,Child_0027,male,2015-12-25,2024-05-08,13.0,13.88,97.0,Normal,yes,no,enumerator2,2024-05-08T00:00:00Z
+KBC-00028,uuid:96Ff1FAB8FfF5111,Burkina Faso,Sahel,UNICEF,Child_0028,female,2015-06-22,2024-12-18,10.3,6.72,88.1,SAM,no,no,enumerator2,2024-12-18T00:00:00Z
+KBC-00029,uuid:96Fd3cf2a94fadbd,Mali,Tombouctou,IRC,Child_0029,female,2019-11-18,2024-04-03,8.9,2.1,52.6,SAM,no,no,enumerator1,2024-04-03T00:00:00Z
+KBC-00030,uuid:614D2E9bAD2c4FA5,Burkina Faso,Est,MSF,Child_0030,male,2017-03-04,2024-01-06,14.3,4.66,101.4,Normal,no,no,enumerator1,2024-01-06T00:00:00Z
+KBC-00031,uuid:78E76e2c0DDB8BAC,Burkina Faso,Nord,MSF,Child_0031,male,2016-07-15,2024-04-15,13.3,12.57,84.7,Normal,yes,no,enumerator3,2024-04-15T00:00:00Z
+KBC-00032,uuid:5d7F09E8Ef37ceFE,Mali,Tombouctou,MSF,Child_0032,female,2017-03-24,2024-11-27,13.9,5.69,80.6,Normal,no,no,enumerator3,2024-11-27T00:00:00Z
+KBC-00033,uuid:7CFC125c3eD68aB3,Mali,Tombouctou,IRC,Child_0033,male,2019-06-24,2024-02-14,12.1,7.66,88.8,MAM,no,yes,enumerator2,2024-02-14T00:00:00Z
+KBC-00034,uuid:c5E15EC1c0d4a7FC,Mali,Gao,ACF,Child_0034,male,2019-02-09,2024-01-31,13.2,10.87,96.5,Normal,yes,no,enumerator2,2024-01-31T00:00:00Z
+KBC-00035,uuid:7aA2f004C9135210,Mali,Mopti,MSF,Child_0035,female,2017-06-01,2024-04-26,13.7,7.19,90.2,Normal,no,no,enumerator2,2024-04-26T00:00:00Z
+KBC-00036,uuid:aE7fe6044b6ed2C9,Mali,Tombouctou,ACF,Child_0036,male,2019-08-28,2024-08-07,12.8,9.21,89.0,Normal,no,no,enumerator2,2024-08-07T00:00:00Z
+KBC-00037,uuid:C15CAbe9ddAFb2AF,Burkina Faso,Nord,MSF,Child_0037,female,2018-10-15,2024-03-07,13.5,10.82,109.1,Normal,no,yes,enumerator1,2024-03-07T00:00:00Z
+KBC-00038,uuid:2cA608eDd14b523B,Burkina Faso,Sahel,MSF,Child_0038,female,2018-12-17,2024-11-04,14.6,8.96,110.4,Normal,no,no,enumerator2,2024-11-04T00:00:00Z
+KBC-00039,uuid:Bf265ED4dAb6C0EA,Niger,Diffa,MSF,Child_0039,male,2018-09-29,2024-12-08,12.3,10.24,73.1,MAM,no,no,enumerator3,2024-12-08T00:00:00Z
+KBC-00040,uuid:0bad9eE8cba01cc8,Niger,Maradi,MSF,Child_0040,female,2018-11-25,2024-10-01,12.5,7.49,86.3,Normal,no,yes,enumerator3,2024-10-01T00:00:00Z
+KBC-00041,uuid:a04Ca5C1418bf3cD,Burkina Faso,Nord,IRC,Child_0041,male,2015-09-25,2024-05-04,11.3,3.37,82.8,SAM,no,no,enumerator2,2024-05-04T00:00:00Z
+KBC-00042,uuid:564cAcDdA9A3a588,Burkina Faso,Nord,IRC,Child_0042,male,2015-04-13,2024-09-15,13.9,9.35,77.5,Normal,no,no,enumerator3,2024-09-15T00:00:00Z
+KBC-00043,uuid:2cda41b8348CA71A,Niger,Maradi,UNICEF,Child_0043,male,2019-10-20,2024-08-14,11.6,6.13,89.9,MAM,no,no,enumerator3,2024-08-14T00:00:00Z
+KBC-00044,uuid:48568BEe3F1Fc0DA,Mali,Tombouctou,MSF,Child_0044,female,2019-03-03,2024-01-06,13.0,10.96,68.7,Normal,no,yes,enumerator2,2024-01-06T00:00:00Z
+KBC-00045,uuid:ccc84Da33B7a2FdA,Burkina Faso,Nord,ACF,Child_0045,male,2015-02-03,2024-05-27,14.2,7.34,101.8,Normal,no,no,enumerator1,2024-05-27T00:00:00Z
+KBC-00046,uuid:6a49C6bDEBe4B70f,Burkina Faso,Est,UNICEF,Child_0046,male,2015-11-16,2024-03-10,13.2,8.17,77.6,Normal,no,no,enumerator2,2024-03-10T00:00:00Z
+KBC-00047,uuid:32070f65f5121Db6,Niger,Zinder,IRC,Child_0047,female,2018-08-20,2025-01-28,12.2,6.24,74.9,MAM,no,no,enumerator3,2025-01-28T00:00:00Z
+KBC-00048,uuid:D94Cca4eb5Fadd30,Burkina Faso,Est,ACF,Child_0048,female,2016-01-26,2024-02-22,9.8,7.13,95.9,SAM,yes,no,enumerator3,2024-02-22T00:00:00Z
+KBC-00049,uuid:B92E18D6fDc1Bcc4,Niger,Maradi,ACF,Child_0049,female,2015-04-20,2024-07-15,12.1,7.01,66.4,MAM,no,no,enumerator1,2024-07-15T00:00:00Z
+KBC-00050,uuid:958bB5C6eD2E01dd,Niger,Diffa,UNICEF,Child_0050,male,2015-11-07,2025-02-15,12.5,9.12,80.1,Normal,no,yes,enumerator3,2025-02-15T00:00:00Z
